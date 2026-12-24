@@ -1,0 +1,4 @@
+#!/bin/sh
+mkdir -p "${SYNOPKG_PKGVAR}" 2>/dev/null || true
+chmod 700 "${SYNOPKG_PKGVAR}" 2>/dev/null || true
+exit 0
